@@ -1,5 +1,3 @@
 // Shared module barrel exports
-export * from './components';
-export * from './services';
-export * from './models';
-export * from './interfaces';
+// TODO: Add exports when components, services, models, and interfaces are created
+export {};

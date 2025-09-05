@@ -1,4 +1,3 @@
 // Core module barrel exports
-export * from './services';
-export * from './models';
-export * from './interfaces';
+// TODO: Add exports when services, models, and interfaces are created
+export {};
